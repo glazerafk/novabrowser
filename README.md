@@ -1,3 +1,7 @@
+> ⚠️ **AI TEST PROJECT**
+>
+> Nova is an experimental project created for AI testing purposes. Some features may be incomplete, unstable, or not work as expected. This project is primarily intended for testing and experimentation.
+
 <p align="center">
   <img src="docs/cover.png" alt="Nova" width="100%">
 </p>
