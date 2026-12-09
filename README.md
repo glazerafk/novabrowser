@@ -18,6 +18,7 @@
 - **Fast.** Chromium engine with GPU acceleration, QUIC and parallel downloads. Idle tabs are unloaded from memory.
 - **Private.** Built-in ad and tracker blocking, secure DNS (Quad9) and no Google services.
 - **Yours.** Light or dark theme, accent color, tabs on top or on the side, and a home page with your own shortcuts and background.
+- **Together.** Browse the same page with a friend: see each other’s cursor, clicks and typing live. Share a 6-letter code, no account needed. Passwords and card fields are never shared.
 - **Always up to date.** Updates itself in the background, and you can roll back to any previous version in one click.
 
 <p align="center">
