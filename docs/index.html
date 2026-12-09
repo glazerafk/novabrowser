@@ -38,6 +38,8 @@
   .lead { color: var(--muted); font-size: 19px; max-width: 620px; margin: 0 auto 34px; }
   .cta { display: inline-flex; align-items: center; gap: 10px; height: 52px; padding: 0 26px; border-radius: 12px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; font-size: 16px; box-shadow: 0 10px 30px rgba(59,130,246,.35); }
   .cta:hover { filter: brightness(1.08); }
+  .ctas { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .cta.alt { background: #1c1e24; box-shadow: none; border: 1px solid var(--line); }
   .sub { color: var(--muted); font-size: 13px; margin-top: 12px; }
   .shot { margin: 50px auto 0; max-width: 1000px; border-radius: 14px; border: 1px solid var(--line); overflow: hidden; box-shadow: 0 40px 120px rgba(0,0,0,.6); }
   .shot img { display: block; width: 100%; }
@@ -57,7 +59,8 @@
     <section class="hero">
       <h1>The browser that's yours.</h1>
       <p class="lead">Fast, beautiful and private. No Google, built-in ad blocking, its own search — and rooms where you browse the same page with friends, live.</p>
-      <a class="cta" href="https://github.com/glazerafk/novabrowser/releases/latest">Download for Windows</a>
+      <div class="ctas"><a class="cta" href="https://github.com/glazerafk/novabrowser/releases/latest">Download for Windows</a>
+      <a class="cta alt" href="https://github.com/glazerafk/novabrowser/releases/latest/download/Nova-Android.apk">Download for Android</a></div>
       <div class="sub">Free · English, Português, Español · Updates itself</div>
       <div class="shot"><img src="home.png" alt="Nova home page"></div>
     </section>
