@@ -1,50 +1,50 @@
 <p align="center">
-  <img src="docs/capa.png" alt="Nova" width="100%">
+  <img src="docs/cover.png" alt="Nova" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/glazerafk/novabrowser/releases/latest"><b>Baixar para Windows</b></a>
-  &nbsp;·&nbsp; Português · English · Español
+  <a href="https://github.com/glazerafk/novabrowser/releases/latest"><b>Download for Windows</b></a>
+  &nbsp;·&nbsp; English · Português · Español
 </p>
 
 ---
 
 <p align="center">
-  <img src="docs/pagina-inicial.png" alt="Página inicial do Nova" width="100%">
+  <img src="docs/home.png" alt="Nova home page" width="100%">
 </p>
 
-## Por que o Nova
+## Why Nova
 
-- **Rápido.** Motor Chromium com aceleração por GPU, QUIC e downloads em paralelo. Abas paradas são descarregadas da memória.
-- **Privado.** Bloqueio de anúncios e rastreadores integrado, DNS seguro (Quad9) e nenhum serviço do Google.
-- **Seu.** Tema claro ou escuro, cor de destaque, abas no topo ou na lateral, página inicial com seus atalhos e sua imagem de fundo.
-- **Sempre atualizado.** Atualiza sozinho em segundo plano, e dá para voltar para qualquer versão anterior em um clique.
+- **Fast.** Chromium engine with GPU acceleration, QUIC and parallel downloads. Idle tabs are unloaded from memory.
+- **Private.** Built-in ad and tracker blocking, secure DNS (Quad9) and no Google services.
+- **Yours.** Light or dark theme, accent color, tabs on top or on the side, and a home page with your own shortcuts and background.
+- **Always up to date.** Updates itself in the background, and you can roll back to any previous version in one click.
 
 <p align="center">
-  <img src="docs/configuracoes.png" alt="Configurações" width="49%">
-  <img src="docs/tema-claro.png" alt="Tema claro com abas verticais" width="49%">
+  <img src="docs/settings.png" alt="Settings" width="49%">
+  <img src="docs/light-theme.png" alt="Light theme with vertical tabs" width="49%">
 </p>
 
-## Instalar
+## Install
 
-1. Baixe o `Nova-Setup-x.y.z.exe` mais recente em [Releases](https://github.com/glazerafk/novabrowser/releases/latest).
-2. Abra o instalador. Se o Windows mostrar “O Windows protegeu o computador”, clique em **Mais informações → Executar assim mesmo** (o instalador ainda não é assinado digitalmente).
+1. Download the latest `Nova-Setup-x.y.z.exe` from [Releases](https://github.com/glazerafk/novabrowser/releases/latest).
+2. Run the installer. If Windows shows “Windows protected your PC”, click **More info → Run anyway** (the installer isn’t code-signed yet).
 
-## Atalhos
+## Shortcuts
 
 | | |
 |---|---|
-| Nova aba | `Ctrl` `T` |
-| Reabrir aba fechada | `Ctrl` `Shift` `T` |
-| Abas verticais | `Ctrl` `B` |
-| Configurações | `Ctrl` `,` |
-| Janela anônima | `Ctrl` `Shift` `N` |
+| New tab | `Ctrl` `T` |
+| Reopen closed tab | `Ctrl` `Shift` `T` |
+| Vertical tabs | `Ctrl` `B` |
+| Settings | `Ctrl` `,` |
+| Private window | `Ctrl` `Shift` `N` |
 
-## Desenvolvimento
+## Development
 
 ```powershell
 npm install
-npm start          # abre o Nova
-npm run dist       # gera o instalador em dist/
-.\publicar.ps1     # publica a versão do package.json em Releases
+npm start          # run Nova
+npm run dist       # build the installer into dist/
+.\publish.ps1      # publish the package.json version to Releases
 ```
