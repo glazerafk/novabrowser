@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/glazerafk/novabrowser/releases/latest"><b>Download for Windows</b></a>
+  &nbsp;·&nbsp; <a href="https://glazerafk.github.io/novabrowser/">Website</a>
   &nbsp;·&nbsp; English · Português · Español
 </p>
 
