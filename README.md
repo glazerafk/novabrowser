@@ -18,7 +18,10 @@
 - **Fast.** Chromium engine with GPU acceleration, QUIC and parallel downloads. Idle tabs are unloaded from memory.
 - **Private.** Built-in ad and tracker blocking, secure DNS (Quad9) and no Google services.
 - **Yours.** Light or dark theme, accent color, tabs on top or on the side, and a home page with your own shortcuts and background.
-- **Together.** Browse the same page with a friend: see each other’s cursor, clicks and typing live. Share a 6-letter code, no account needed. Passwords and card fields are never shared.
+- **Nova Search.** Nova’s own search page: instant answers (calculator, unit and currency conversion, weather, world clock, password generator), a Wikipedia knowledge panel and results from the independent web. Plus `!bangs` like `!yt`, `!w` and `!gh` with any engine.
+- **Command palette.** Press `Ctrl` `K` to jump to any tab, bookmark, history entry or browser action.
+- **Together.** Browse the same page with a friend: see each other’s cursor, clicks and typing live. Share a 6-letter code; the host approves who joins and controls navigation. Passwords, cards and sign-in forms are never shared.
+- **Little things.** Picture-in-picture for any video, one-click tab mute, page screenshots, and optional dark mode for every website.
 - **Always up to date.** Updates itself in the background, and you can roll back to any previous version in one click.
 
 <p align="center">
@@ -35,6 +38,7 @@
 
 | | |
 |---|---|
+| Command palette | `Ctrl` `K` |
 | New tab | `Ctrl` `T` |
 | Reopen closed tab | `Ctrl` `Shift` `T` |
 | Vertical tabs | `Ctrl` `B` |
