@@ -21,6 +21,7 @@
 - **Nova Search.** Nova’s own search page: instant answers (calculator, unit and currency conversion, weather, world clock, password generator), a Wikipedia knowledge panel and results from the independent web. Plus `!bangs` like `!yt`, `!w` and `!gh` with any engine.
 - **Command palette.** Press `Ctrl` `K` to jump to any tab, bookmark, history entry or browser action.
 - **Together.** Browse the same page with a friend: see each other’s cursor, clicks and typing live. Share a 6-letter code; the host approves who joins and controls navigation. Passwords, cards and sign-in forms are never shared.
+- **Rooms (Party Browser).** Make your Together session public, or private with a password, and it shows up in the Rooms list for anyone using Nova. Passwords are checked with a challenge and never sent over the network.
 - **Little things.** Picture-in-picture for any video, one-click tab mute, page screenshots, and optional dark mode for every website.
 - **Always up to date.** Updates itself in the background, and you can roll back to any previous version in one click.
 
